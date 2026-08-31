@@ -1,0 +1,898 @@
+{
+  "ABRAMS": [
+    {
+      "item": "Rebuttal",
+      "category": "Main counter",
+      "effect": "Melee resistance; fits easily into the build."
+    },
+    {
+      "item": "Juggernaut",
+      "category": "Main counter",
+      "effect": "Large amount of melee resistance."
+    },
+    {
+      "item": "Decay",
+      "category": "Anti-heal / damage",
+      "effect": "Max-HP and current-HP percentage damage; anti-heal is useful."
+    },
+    {
+      "item": "Toxic Bullets",
+      "category": "Anti-heal / damage",
+      "effect": "Max-HP/current-HP percentage damage and anti-heal."
+    },
+    {
+      "item": "Warp Stone",
+      "category": "Mobility",
+      "effect": "Avoids his charge and slam."
+    },
+    {
+      "item": "Indomitable",
+      "category": "Avoid",
+      "effect": "Do not buy: his charge can trigger Indomitable twice, then still stun you."
+    }
+  ],
+  "APOLLO": [
+    {
+      "item": "Slowing Hex",
+      "category": "Main counter",
+      "effect": "Shuts down three of his four abilities."
+    },
+    {
+      "item": "Silence Wave",
+      "category": "Alternative",
+      "effect": "Useful if he removes Slowing Hex with Debuff Remover."
+    },
+    {
+      "item": "Counter Spell",
+      "category": "Main counter",
+      "effect": "Can counter his ultimate after or before the silence."
+    },
+    {
+      "item": "Spellbreaker",
+      "category": "Defensive",
+      "effect": "Reduces a large portion of his burst spirit damage."
+    }
+  ],
+  "BEBOP": [
+    {
+      "item": "Indomitable",
+      "category": "Main counter",
+      "effect": "Completely negates his first hook."
+    },
+    {
+      "item": "Unstoppable",
+      "category": "Main counter",
+      "effect": "Helps you escape after being hooked."
+    },
+    {
+      "item": "Warp Stone",
+      "category": "Mobility",
+      "effect": "Escape after hook or break line of sight around a corner."
+    },
+    {
+      "item": "Counter Spell",
+      "category": "Bomb counter",
+      "effect": "Counters the bomb."
+    },
+    {
+      "item": "Dispel Magic",
+      "category": "Bomb counter",
+      "effect": "Removes the bomb."
+    }
+  ],
+  "BILLY": [
+    {
+      "item": "Rebuttal",
+      "category": "Main counter",
+      "effect": "Good against his melee-focused damage."
+    },
+    {
+      "item": "Slowing Hex",
+      "category": "CC",
+      "effect": "Stops him from using Rising Ram to escape freely."
+    },
+    {
+      "item": "Counter Spell",
+      "category": "Ultimate / escape",
+      "effect": "Can help get away from his ultimate."
+    },
+    {
+      "item": "Unstoppable",
+      "category": "Ultimate / escape",
+      "effect": "Alternative for dealing with his ultimate."
+    },
+    {
+      "item": "Ethernal Shift",
+      "category": "Ultimate / escape",
+      "effect": "Alternative for surviving/getting away from his ultimate."
+    },
+    {
+      "item": "Dispel Magic",
+      "category": "Debuff counter",
+      "effect": "Removes Wrecked's debuff and can negate its damage."
+    }
+  ],
+  "CALICO": [
+    {
+      "item": "Slowing Hex",
+      "category": "CC",
+      "effect": "Shuts down most/all of her abilities except Bomb."
+    },
+    {
+      "item": "Silence Wave",
+      "category": "CC",
+      "effect": "Also shuts down her abilities."
+    },
+    {
+      "item": "Cursed Relic",
+      "category": "CC",
+      "effect": "Useful because she is highly mobile while cooldowns are available."
+    },
+    {
+      "item": "Spirit Resilience",
+      "category": "Defensive",
+      "effect": "Her burst is spirit damage; helps survive her combo."
+    }
+  ],
+  "CELESTE": [
+    {
+      "item": "Slowing Hex",
+      "category": "CC",
+      "effect": "Helps chase her; added gravity makes it easier to bring her to the floor."
+    },
+    {
+      "item": "Knockdown",
+      "category": "CC",
+      "effect": "Gets her out of the sky and helps secure kills."
+    },
+    {
+      "item": "Dispel Magic",
+      "category": "Debuff counter",
+      "effect": "Removes Light Eater's Sack and nullifies most of its damage."
+    },
+    {
+      "item": "Disarming Hex",
+      "category": "Gun counter",
+      "effect": "Celeste can secretly function as a gun character; turns off her gun."
+    }
+  ],
+  "THE DOORMAN": [
+    {
+      "item": "Silence Wave",
+      "category": "CC",
+      "effect": "Slowing Hex does not work on his door; Silence Wave can stop him."
+    },
+    {
+      "item": "Cursed Relic",
+      "category": "CC / anti-Cheat Death",
+      "effect": "Effective CC; can remove Cheat Death."
+    },
+    {
+      "item": "Warp Stone",
+      "category": "Ultimate escape",
+      "effect": "Escape after the ultimate combo and avoid the follow-up setup."
+    },
+    {
+      "item": "Unstoppable",
+      "category": "Ultimate escape",
+      "effect": "Prevents the time-slow effect after leaving his ultimate."
+    },
+    {
+      "item": "Counter Spell",
+      "category": "Ultimate escape",
+      "effect": "Avoids the initial door hit or the post-door setup."
+    }
+  ],
+  "DRIFTER": [
+    {
+      "item": "Dispel Magic",
+      "category": "Debuff counter",
+      "effect": "Removes his mark and Toxic Bullets proc."
+    },
+    {
+      "item": "Counter Spell",
+      "category": "Ultimate counter",
+      "effect": "His ultimate is telegraphed; can be countered preemptively."
+    },
+    {
+      "item": "Disarming Hex",
+      "category": "Gun counter",
+      "effect": "Turns off a gun-dependent character."
+    },
+    {
+      "item": "Divine Barrier",
+      "category": "Ultimate defense",
+      "effect": "Can completely nullify the ultimate's effect."
+    },
+    {
+      "item": "Metal Skin",
+      "category": "Defensive",
+      "effect": "Effective against many stacks, but does not stop debuffs from proccing."
+    }
+  ],
+  "DYNAMO": [
+    {
+      "item": "Unstoppable",
+      "category": "Ultimate counter",
+      "effect": "Main option to survive/counter his ultimate."
+    },
+    {
+      "item": "Reactive Barrier",
+      "category": "Alternative",
+      "effect": "Possible option, but you can still die during his ultimate."
+    },
+    {
+      "item": "Rescue Beam",
+      "category": "Team utility",
+      "effect": "Can pull allies out once Dynamo has Unstoppable and cannot cancel the ultimate."
+    },
+    {
+      "item": "Indomitable",
+      "category": "Avoid",
+      "effect": "Does not work against his ultimate."
+    }
+  ],
+  "GRAVES": [
+    {
+      "item": "Ricochet",
+      "category": "Wave clear",
+      "effect": "Especially strong for non-gun characters; procs from skulls and ghouls."
+    },
+    {
+      "item": "Dispel Magic",
+      "category": "Debuff / wall counter",
+      "effect": "Can help escape the wall or remove Toxic Bullets."
+    },
+    {
+      "item": "Return Fire",
+      "category": "Skull counter",
+      "effect": "Can destroy skulls, but requires Graves to shoot on the same frame the skulls hit."
+    }
+  ],
+  "GREY TALON": [
+    {
+      "item": "Rusted Barrel",
+      "category": "Lane counter",
+      "effect": "Surprisingly effective during early laning."
+    },
+    {
+      "item": "Slowing Hex",
+      "category": "CC",
+      "effect": "Useful late game when he pivots toward spirit."
+    },
+    {
+      "item": "Knockdown",
+      "category": "CC",
+      "effect": "Shuts down his late-game mobility/flight."
+    },
+    {
+      "item": "Spellbreaker",
+      "category": "Burst defense",
+      "effect": "Negates much of his charged-shot damage."
+    }
+  ],
+  "HAZE": [
+    {
+      "item": "Indomitable",
+      "category": "Main counter",
+      "effect": "Instant choice over Unstoppable; can save you from an unpredictable ultimate."
+    },
+    {
+      "item": "Plated Armor",
+      "category": "Damage defense",
+      "effect": "Stops her stack buildup; slower stacking means less damage."
+    },
+    {
+      "item": "Metal Skin",
+      "category": "Temporary defense",
+      "effect": "Very effective temporarily, but you still receive stacks; can also be removed by Curse."
+    },
+    {
+      "item": "Dispel Magic",
+      "category": "Debuff counter",
+      "effect": "Removes stacks received while using Metal Skin."
+    }
+  ],
+  "HOLIDAY": [
+    {
+      "item": "Counter Spell",
+      "category": "Lasso counter",
+      "effect": "Can counter the lasso with a quick reaction."
+    },
+    {
+      "item": "Unstoppable",
+      "category": "Lasso counter",
+      "effect": "Counters the lasso."
+    },
+    {
+      "item": "Indomitable",
+      "category": "Main counter",
+      "effect": "Makes you effectively immune to Holiday's lasso."
+    },
+    {
+      "item": "Spirit Resist",
+      "category": "Defensive",
+      "effect": "Helps avoid damage from her barrels."
+    },
+    {
+      "item": "Slowing Hex",
+      "category": "CC",
+      "effect": "Shuts down her jump pads."
+    }
+  ],
+  "INFERNUS": [
+    {
+      "item": "Dispel Magic",
+      "category": "Main counter",
+      "effect": "Immediately removes his burn proc; highly recommended whenever he is on the enemy team."
+    },
+    {
+      "item": "Counter Spell",
+      "category": "Alternative",
+      "effect": "Helps avoid the range of his ultimate."
+    },
+    {
+      "item": "Warp Stone",
+      "category": "Alternative",
+      "effect": "Helps avoid the range of his ultimate."
+    },
+    {
+      "item": "Plated Armor",
+      "category": "Damage defense",
+      "effect": "Helps avoid buildup of his damage."
+    },
+    {
+      "item": "Juggernaut",
+      "category": "Damage defense",
+      "effect": "Alternative to Plated Armor, especially versus another M1 carry."
+    }
+  ],
+  "IVY": [
+    {
+      "item": "Dispel Magic",
+      "category": "Gun-build counter",
+      "effect": "Strong against gun Ivy rushing Capacitor."
+    },
+    {
+      "item": "Metal Skin",
+      "category": "Gun defense",
+      "effect": "Good against gun-focused Ivy."
+    },
+    {
+      "item": "Counter Spell",
+      "category": "Stone Form counter",
+      "effect": "Counters Stone Form so you can walk away for free."
+    },
+    {
+      "item": "Unstoppable",
+      "category": "Alternative",
+      "effect": "Alternative to Counter Spell against her build."
+    }
+  ],
+  "KELVIN": [
+    {
+      "item": "Slowing Hex",
+      "category": "Early CC",
+      "effect": "Use before Path; does not stop an already-active Path."
+    },
+    {
+      "item": "Knockdown",
+      "category": "Anti-air",
+      "effect": "Knocks him to the floor through Path and is very effective."
+    },
+    {
+      "item": "Silence Wave",
+      "category": "Ultimate counter",
+      "effect": "Can stop him from using his ultimate if timed well."
+    },
+    {
+      "item": "Toxic Bullets",
+      "category": "Anti-heal",
+      "effect": "Effective inside his healing dome."
+    },
+    {
+      "item": "Heal Bane",
+      "category": "Anti-heal",
+      "effect": "Effective against his healing dome."
+    },
+    {
+      "item": "Spirit Burn",
+      "category": "Anti-heal",
+      "effect": "Effective against his healing dome."
+    },
+    {
+      "item": "Ethernal Shift",
+      "category": "Ultimate escape",
+      "effect": "Can time out his dome and hopefully escape afterward."
+    }
+  ],
+  "LADY GEIST": [
+    {
+      "item": "Decay",
+      "category": "Anti-heal",
+      "effect": "Excellent when she is low HP."
+    },
+    {
+      "item": "Silence Wave",
+      "category": "CC",
+      "effect": "One of the few ways to shut her down and prevent her ultimate."
+    },
+    {
+      "item": "Silencer",
+      "category": "CC",
+      "effect": "Alternative for stopping her abilities/ultimate."
+    },
+    {
+      "item": "Dispel Magic",
+      "category": "Debuff counter",
+      "effect": "Can remove one of her drains."
+    },
+    {
+      "item": "Counter Spell",
+      "category": "Ultimate counter",
+      "effect": "Can counter her ultimate."
+    },
+    {
+      "item": "Metal Skin",
+      "category": "Gun defense",
+      "effect": "Late-game option when she becomes a gun carry."
+    },
+    {
+      "item": "Plated Armor",
+      "category": "Gun defense",
+      "effect": "Late-game option when she becomes a gun carry."
+    }
+  ],
+  "LASH": [
+    {
+      "item": "Enchanter's Barrier",
+      "category": "Spirit defense",
+      "effect": "Large amount of spirit resistance helps survive Lash's damage."
+    },
+    {
+      "item": "Spirit Resilience",
+      "category": "Spirit defense",
+      "effect": "Adds spirit resistance against Lash's damage."
+    },
+    {
+      "item": "Indomitable",
+      "category": "Ultimate defense",
+      "effect": "General option against his ultimate."
+    },
+    {
+      "item": "Unstoppable",
+      "category": "Ultimate defense",
+      "effect": "General option against his ultimate."
+    },
+    {
+      "item": "Counter Spell",
+      "category": "Ultimate defense",
+      "effect": "Can avoid his ultimate."
+    },
+    {
+      "item": "Ethernal Shift",
+      "category": "Ultimate counter",
+      "effect": "Strongest option according to the speaker; can make his slam do zero damage."
+    },
+    {
+      "item": "Slowing Hex",
+      "category": "CC",
+      "effect": "Makes it harder for him to escape; also detrimental to his movement."
+    },
+    {
+      "item": "Knockdown",
+      "category": "CC / setup",
+      "effect": "Mentioned as an option when he goes to look for targets."
+    }
+  ],
+  "MCGINNIS": [
+    {
+      "item": "Monster Rounds",
+      "category": "Turret counter",
+      "effect": "Turrets count as NPCs, so Monster Rounds increases damage to them."
+    },
+    {
+      "item": "Cultist",
+      "category": "Turret counter",
+      "effect": "Alternative for dealing with her turrets."
+    },
+    {
+      "item": "Knockdown",
+      "category": "CC",
+      "effect": "She buys Indomitable; multiple Knockdowns or other stuns are needed."
+    }
+  ],
+  "MINA": [
+    {
+      "item": "Slowing Hex",
+      "category": "CC",
+      "effect": "Can be used, but her Debuff Remover removes it, requiring another application."
+    },
+    {
+      "item": "Silence Wave",
+      "category": "CC",
+      "effect": "Alternative way to shut her down."
+    },
+    {
+      "item": "Cursed Relic",
+      "category": "CC",
+      "effect": "Alternative way to shut her down."
+    },
+    {
+      "item": "Knockdown",
+      "category": "Avoid",
+      "effect": "Not effective because she can use Bats on the timer."
+    }
+  ],
+  "MIRAGE": [
+    {
+      "item": "Dispel Magic",
+      "category": "Main counter",
+      "effect": "Removes Beetle debuff/damage reduction, marks and Tornado lift; also stops healing from Beetle."
+    },
+    {
+      "item": "Unstoppable",
+      "category": "Debuff defense",
+      "effect": "Strong against Basilisk/quad Tornado build and includes debuff reduction."
+    },
+    {
+      "item": "Slowing Hex",
+      "category": "CC",
+      "effect": "Useful, but two may be needed due to his Debuff Remover."
+    }
+  ],
+  "MO & KRILL": [
+    {
+      "item": "Counter Spell",
+      "category": "Ultimate counter",
+      "effect": "Can avoid the combo, but timing is difficult."
+    },
+    {
+      "item": "Indomitable",
+      "category": "Ultimate defense",
+      "effect": "Valid option against the combo."
+    },
+    {
+      "item": "Unstoppable",
+      "category": "Ultimate defense",
+      "effect": "Valid option against the combo."
+    },
+    {
+      "item": "Toxic Bullets",
+      "category": "Anti-heal",
+      "effect": "Preferred anti-heal because Mo & Krill has a large HP pool."
+    },
+    {
+      "item": "Decay",
+      "category": "Anti-heal",
+      "effect": "Preferred anti-heal against his large HP pool."
+    },
+    {
+      "item": "Debuff Reducer",
+      "category": "Debuff defense",
+      "effect": "Extremely strong against Mo's ultimate."
+    }
+  ],
+  "PAIGE": [
+    {
+      "item": "Dispel Magic",
+      "category": "Main counter",
+      "effect": "Counters her Knockdown and Root."
+    },
+    {
+      "item": "Unstoppable",
+      "category": "Alternative",
+      "effect": "Alternative to Dispel Magic."
+    }
+  ],
+  "PARADOX": [
+    {
+      "item": "Indomitable",
+      "category": "Ultimate counter",
+      "effect": "Carbine does not proc it; only her ultimate does."
+    },
+    {
+      "item": "Dispel Magic",
+      "category": "Debuff counter",
+      "effect": "Removes her amp stacks because they count as a debuff."
+    }
+  ],
+  "POCKET": [
+    {
+      "item": "Slowing Hex",
+      "category": "Main counter",
+      "effect": "Stops him from taking his cloak, though it does not stop him throwing it."
+    },
+    {
+      "item": "Silence Wave",
+      "category": "CC",
+      "effect": "Stops him entering Briefcase to avoid Slowing Hex cooldown."
+    },
+    {
+      "item": "Cursed Relic",
+      "category": "CC",
+      "effect": "Same concept: prevents Briefcase escape."
+    },
+    {
+      "item": "Counter Spell",
+      "category": "Ultimate counter",
+      "effect": "Counters his telegraphed ultimate."
+    },
+    {
+      "item": "Divine Barrier",
+      "category": "Ultimate defense",
+      "effect": "Helps negate his ultimate."
+    }
+  ],
+  "REM": [
+    {
+      "item": "Slowing Hex",
+      "category": "CC",
+      "effect": "Stops his second ability and can prevent him jumping to an ally."
+    },
+    {
+      "item": "Counter Spell",
+      "category": "Ultimate counter",
+      "effect": "His ultimate is telegraphed and easy to counter."
+    },
+    {
+      "item": "Heal Bane",
+      "category": "Anti-heal",
+      "effect": "Generic anti-heal is strong because of his large healing numbers."
+    }
+  ],
+  "SEVEN": [
+    {
+      "item": "Dispel Magic",
+      "category": "Stun / debuff counter",
+      "effect": "Removes his telegraphed point-and-click stun and Toxic Bullets proc."
+    },
+    {
+      "item": "Knockdown",
+      "category": "Ultimate counter",
+      "effect": "Useful from an ally while Seven is ulting."
+    },
+    {
+      "item": "Disarming Hex",
+      "category": "Gun counter",
+      "effect": "Turns off the gun of this carry."
+    }
+  ],
+  "SHIV": [
+    {
+      "item": "Dispel Magic",
+      "category": "Main counter",
+      "effect": "Removes many of his debuffs, including Decay-related effects."
+    },
+    {
+      "item": "Spellbreaker",
+      "category": "Burst / debuff defense",
+      "effect": "Reduces burst and shortens durations of knives, Decay and dash debuffs."
+    },
+    {
+      "item": "Heal Bane",
+      "category": "Anti-heal",
+      "effect": "Generic healing reduction is effective."
+    }
+  ],
+  "SILVER": [
+    {
+      "item": "Return Fire",
+      "category": "Gun counter",
+      "effect": "Surprisingly strong in human form; can reflect significant damage."
+    },
+    {
+      "item": "Metal Skin",
+      "category": "Wolf-form defense",
+      "effect": "Very strong against her wolf form."
+    },
+    {
+      "item": "Warp Stone",
+      "category": "Mobility counter",
+      "effect": "Can warp over her dash, causing her to fly past you."
+    },
+    {
+      "item": "Disarming Hex",
+      "category": "Gun/claw counter",
+      "effect": "Turns off her attacks during her ultimate."
+    },
+    {
+      "item": "Slowing Hex",
+      "category": "CC",
+      "effect": "Stops her dash and makes her much easier to avoid."
+    }
+  ],
+  "SINCLAIR": [
+    {
+      "item": "Slowing Hex",
+      "category": "CC",
+      "effect": "Stops his repeated teleport interaction."
+    },
+    {
+      "item": "Knockdown",
+      "category": "CC",
+      "effect": "Generally useful against his ultimate."
+    },
+    {
+      "item": "Unstoppable",
+      "category": "Ultimate defense",
+      "effect": "Good depending on which ultimate he grabs."
+    },
+    {
+      "item": "Spellbreaker",
+      "category": "Burst defense",
+      "effect": "Counters his 1,000-damage bolts."
+    }
+  ],
+  "VENATOR": [
+    {
+      "item": "Metal Skin",
+      "category": "Main counter",
+      "effect": "He is almost entirely gun damage; Metal Skin can block his entire ultimate."
+    },
+    {
+      "item": "Disarming Hex",
+      "category": "Gun counter",
+      "effect": "Turns off his gun and prevents him from dealing damage."
+    }
+  ],
+  "VICTOR": [
+    {
+      "item": "Decay",
+      "category": "Anti-heal",
+      "effect": "Stops/reduces his healing."
+    },
+    {
+      "item": "Heal Bane",
+      "category": "Anti-heal",
+      "effect": "Stops/reduces his healing."
+    },
+    {
+      "item": "Spirit Burn",
+      "category": "Anti-heal",
+      "effect": "Stops/reduces his healing."
+    },
+    {
+      "item": "Slowing Hex",
+      "category": "CC",
+      "effect": "Makes the slow/lumbering character easier to keep outside his damage and healing."
+    },
+    {
+      "item": "Cursed Relic",
+      "category": "CC / timing",
+      "effect": "Best used to shut down Infuser or immediately after he exits ultimate."
+    }
+  ],
+  "VINDICTA": [
+    {
+      "item": "Knockdown",
+      "category": "Main counter",
+      "effect": "Extremely effective against her; forces defensive purchases."
+    },
+    {
+      "item": "Slowing Hex",
+      "category": "CC",
+      "effect": "Stops her from using Flight; usually less important because she can be burst down."
+    },
+    {
+      "item": "Phantom Strike",
+      "category": "Gap close",
+      "effect": "Ruins her positioning and forces her to predict with Counter Spell."
+    }
+  ],
+  "VISCOUS": [
+    {
+      "item": "Cursed Relic",
+      "category": "Buff counter",
+      "effect": "Removes the Cube buff."
+    },
+    {
+      "item": "Rebuttal",
+      "category": "Melee counter",
+      "effect": "Puddle Punches can heal you when parried."
+    }
+  ],
+  "VYPER": [
+    {
+      "item": "Return Fire",
+      "category": "Main counter",
+      "effect": "Makes her damage herself; especially strong when stacking resistances."
+    },
+    {
+      "item": "Metal Skin",
+      "category": "Survival",
+      "effect": "Reduces damage taken but does not stop poison buildup."
+    },
+    {
+      "item": "Disarming Hex",
+      "category": "Survival",
+      "effect": "Stops her from shooting, reducing incoming damage but not poison buildup."
+    },
+    {
+      "item": "Knockdown",
+      "category": "CC",
+      "effect": "Stops her momentum and briefly stuns her."
+    },
+    {
+      "item": "Dispel Magic",
+      "category": "Poison counter",
+      "effect": "Removes her poison."
+    },
+    {
+      "item": "Indomitable",
+      "category": "Stun counter",
+      "effect": "Stops her fast stun; more predictable than Unstoppable because she must proc it."
+    }
+  ],
+  "WARDEN": [
+    {
+      "item": "Dispel Magic",
+      "category": "Main counter",
+      "effect": "Removes his Cage; required against max-Cage Warden."
+    },
+    {
+      "item": "Unstoppable",
+      "category": "Alternative",
+      "effect": "Alternative to Dispel Magic against Cage."
+    },
+    {
+      "item": "Metal Skin",
+      "category": "Fed Warden defense",
+      "effect": "Useful if he becomes very fed; speaker considers it more effective than Plated Armor."
+    },
+    {
+      "item": "Plated Armor",
+      "category": "Fed Warden defense",
+      "effect": "Alternative defensive option if he becomes very fed."
+    },
+    {
+      "item": "Heal Bane",
+      "category": "Ultimate defense",
+      "effect": "Reduces healing during his ultimate."
+    }
+  ],
+  "WRAITH": [
+    {
+      "item": "Unstoppable",
+      "category": "Main counter",
+      "effect": "Her instant ultimate can be escaped after activating Unstoppable; ultimate cannot be Debuff Removed."
+    },
+    {
+      "item": "Plated Armor",
+      "category": "Damage defense",
+      "effect": "Stops her card buildup, which represents most of her damage."
+    }
+  ],
+  "YAMATO": [
+    {
+      "item": "Debuff Remover",
+      "category": "Main counter",
+      "effect": "Removes her point-and-click signal/ability effect."
+    },
+    {
+      "item": "Spirit Resist",
+      "category": "Main defense",
+      "effect": "All of her damage is spirit damage."
+    },
+    {
+      "item": "Counter Spell",
+      "category": "Alternative",
+      "effect": "Her damage is telegraphed, including during ultimate."
+    },
+    {
+      "item": "Curse",
+      "category": "Ultimate prevention",
+      "effect": "Stops her from using her ultimate."
+    },
+    {
+      "item": "Silencer",
+      "category": "Ultimate prevention",
+      "effect": "Stops her from using her ultimate."
+    },
+    {
+      "item": "Silence Wave",
+      "category": "Ultimate prevention",
+      "effect": "Stops her from using her ultimate."
+    }
+  ]
+}
